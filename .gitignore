@@ -1,0 +1,51 @@
+﻿# Kaggle dataset (download separately)
+data/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache / build
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Test / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets (keep only the example template)
+.env
+.env.*
+*.env
+.streamlit/secrets.toml
+secrets.toml
+!secrets.example.toml
+*.key
+*.pem
+credentials*
+
+# Runtime artifacts
+frontend/assets/studio/
+*.db-journal
+*.db-wal
+*.db-shm
+*.tmp
+*.tmp.*
+*.temp
+*.log
+
+# Editor / OS / local tooling
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
